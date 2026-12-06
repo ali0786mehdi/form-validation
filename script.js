@@ -9,8 +9,8 @@ $("#submitbutton").click(function () {
 
     const email = $("#Email").val().trim();
     const phone = $("#phoneno").val().trim();
-    const password = $("#password").val().trim();
-    const confirmPassword = $("#confirmpassword").val().trim();
+    const password = $("#password").val();
+    const confirmPassword = $("#confirmpassword").val();
 
     // Email
     if (email === "") {
