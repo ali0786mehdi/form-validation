@@ -26,12 +26,14 @@ This project is a simple user registration form that includes front-end validati
 ### ❌ Error Message Box (Red)
 If any required field is left blank or contains invalid input, error messages are shown like this:
 
-![Error Message Example]![alt text](error.png)
+![Error Message Example](error.png)
 
-### ✅ Success Message Box (Green)
+### Earlier success message (green)
 When all fields are valid, a green box appears confirming the registration:
 
-![Success Message Example]![alt text](success.png)
+The current form confirms validation only. It does not register an account.
+
+![Earlier validation success message](success.png)
 
 ## 📄 Validation Rules
 
@@ -59,4 +61,3 @@ When all fields are valid, a green box appears confirming the registration:
 - On clicking the **Submit** button:
   - If any fields are invalid or empty, an error message is displayed inside a red box.
   - If all fields are valid, a success message is shown in a green box.
-
