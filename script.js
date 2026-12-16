@@ -46,7 +46,7 @@ $("#submitbutton").click(function () {
     // Show messages AFTER validation
     if (errormessage === "" && missingfield === "") {
         $("#errors").hide().html("");
-        $("#success").html("✅ You are successfully registered!").fadeIn();
+        $("#success").html("All fields passed validation. This demo does not create an account.").fadeIn();
     } else {
         $("#success").hide().html("");
         $("#errors").html(errormessage + missingfield).fadeIn();
